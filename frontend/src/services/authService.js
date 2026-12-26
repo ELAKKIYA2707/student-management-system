@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:8080/api/auth";
+const API_URL = `${import.meta.env.VITE_API_BASE_URL || (import.meta.env.PROD ? "https://student-management-system-xbw3.onrender.com" : "http://localhost:8080")}/api/auth`;";
 
 // Helper: Handle API responses
 async function handleResponse(response, defaultMessage) {
