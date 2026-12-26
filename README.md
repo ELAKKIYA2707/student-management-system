@@ -54,6 +54,11 @@ A full-stack web application designed to simplify student information management
 ### Settings
 ![Settings](screenshots/settings.png)
 
+
+## 🚀 Live Demo
+
+[Click here to view the Student Management System](https://student-management-system-opal-three.vercel.app/)
+
 ## Technology Stack
 
 ### Frontend
