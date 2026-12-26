@@ -15,7 +15,6 @@ A full-stack web application designed to simplify student information management
 - **Profile Management:** Update administrator profile and password.
 - **Data Isolation:** Ensure administrators access only their own records.
 
-## Application Screenshots
 
 ## Application Screenshots
 
