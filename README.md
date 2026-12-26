@@ -15,6 +15,46 @@ A full-stack web application designed to simplify student information management
 - **Profile Management:** Update administrator profile and password.
 - **Data Isolation:** Ensure administrators access only their own records.
 
+## Application Screenshots
+
+## Application Screenshots
+
+### Landing Page
+![Landing Page](screenshots/landing-page.png)
+
+### Admin Login
+![Login](screenshots/login.png)
+
+### Admin Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Student Management
+![Students](screenshots/students.png)
+
+### Department Management
+![Departments](screenshots/departments.png)
+
+### Course Management
+![Courses](screenshots/courses.png)
+
+### Attendance Management
+![Attendance](screenshots/attendance.png)
+
+### Examinations
+![Examinations](screenshots/examinations.png)
+
+### Marks Management
+![Marks](screenshots/marks.png)
+
+### Reports
+![Reports](screenshots/reports.png)
+
+### Admin Profile
+![Profile](screenshots/profile.png)
+
+### Settings
+![Settings](screenshots/settings.png)
+
 ## Technology Stack
 
 ### Frontend
