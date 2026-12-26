@@ -1,0 +1,18 @@
+# Database backups
+*.sql
+*.sql.gz
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.github/modernize/
