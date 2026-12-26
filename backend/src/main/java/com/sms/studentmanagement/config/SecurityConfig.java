@@ -3,6 +3,7 @@ package com.sms.studentmanagement.config;
 
 import com.sms.studentmanagement.security.JwtAuthenticationFilter;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
@@ -24,6 +25,9 @@ public class SecurityConfig {
 
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
 
+    @Value("${app.frontend.url:http://localhost:5173}")
+    private String frontendUrl;
+
     public SecurityConfig(JwtAuthenticationFilter jwtAuthenticationFilter) {
         this.jwtAuthenticationFilter = jwtAuthenticationFilter;
     }
@@ -34,16 +38,25 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                Arrays.asList("http://localhost:5173")
+                Arrays.asList(
+                        "http://localhost:5173",
+                        frontendUrl
+                )
         );
 
         configuration.setAllowedMethods(
-                Arrays.asList("GET", "POST", "PUT",
-                        "DELETE", "OPTIONS", "PATCH")
+                Arrays.asList(
+                        "GET", "POST", "PUT",
+                        "DELETE", "OPTIONS", "PATCH"
+                )
         );
 
         configuration.setAllowedHeaders(
-                Arrays.asList("Authorization", "Content-Type", "Accept")
+                Arrays.asList(
+                        "Authorization",
+                        "Content-Type",
+                        "Accept"
+                )
         );
 
         configuration.setExposedHeaders(
